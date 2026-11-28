@@ -1,0 +1,21 @@
+Comando: winget install --id ZAP.ZAP --exact --source winget --accept-source-agreements
+Found Zed Attack Proxy [ZAP.ZAP] Version 2.17.0
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+This package requires the following dependencies:
+  - Packages
+      EclipseAdoptium.Temurin.17.JRE
+(1/1) Found Eclipse Temurin JRE with Hotspot 17 [EclipseAdoptium.Temurin.17.JRE] Version 17.0.20.101
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Downloading https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1+1/OpenJDK17U-jre_x64_windows_hotspot_17.0.20.1_1.msi
+Successfully verified installer hash
+Starting package install...
+Successfully installed
+
+Downloading https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2_17_0_windows.exe
+Successfully verified installer hash
+Starting package install...
+The installer will request to run as administrator. Expect a prompt.
+Successfully installed
+Exit code: 0

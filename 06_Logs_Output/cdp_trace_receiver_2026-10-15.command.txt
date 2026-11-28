@@ -1,0 +1,3 @@
+python C:\Cybersecurity-Project\02_Setup_Ambiente\save_cdp_trace.py
+bound 127.0.0.1:8002; PID 9324; one POST through CUA browser form
+Stopped after MAN-002-browser-cdp.json capture

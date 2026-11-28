@@ -1,0 +1,60 @@
+{
+  "startedUtc": "2026-10-15T12:14:41.855752+00:00",
+  "startedLocal": "2026-10-15T14:14:41.855761+02:00",
+  "finishedUtc": "2026-10-15T12:14:44.038949+00:00",
+  "repository": "bkimminich/juice-shop",
+  "registryTokenRequestUrl": "https://auth.docker.io/token?service=registry.docker.io&scope=repository:bkimminich/juice-shop:pull",
+  "registryTokenStored": false,
+  "networkScope": "OCI index, linux/amd64 image manifest, image config blob, and tag index only; no filesystem layers",
+  "historicIndexDigest": "sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e",
+  "linuxAmd64ManifestDigest": "sha256:2de55d24fbc5b690ea02e5e0edd08f94b3a43bc99a0c8eb18ecbc869f8c68568",
+  "linuxAmd64ConfigDigest": "sha256:0cec496d878c6855a1c81694c9f91564082f418b84aece87538adb8850d2437e",
+  "imageConfigCreated": "2026-08-11T05:23:51.224699303Z",
+  "imageVersionLabel": "20.2.0",
+  "imageRevisionLabel": "5658473",
+  "comparisonTag": "v20.2.0",
+  "comparisonTagIndexDigestAtCheck": "sha256:8739101ade29358abb5469ee66ae78e582c97ed0a5543a4ad102e5fa5193526b",
+  "comparisonTagDiffersFromHistoric": true,
+  "responses": {
+    "historicIndex": {
+      "requestedUrl": "https://registry-1.docker.io/v2/bkimminich/juice-shop/manifests/sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e",
+      "httpStatus": 200,
+      "contentType": "application/vnd.oci.image.index.v1+json",
+      "dockerContentDigest": "sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e",
+      "responseDate": "Thu, 15 Oct 2026 12:14:42 GMT",
+      "bodyBytes": 1609,
+      "bodySHA256": "sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e",
+      "expectedDescriptorDigest": "sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e"
+    },
+    "linuxAmd64Manifest": {
+      "requestedUrl": "https://registry-1.docker.io/v2/bkimminich/juice-shop/manifests/sha256:2de55d24fbc5b690ea02e5e0edd08f94b3a43bc99a0c8eb18ecbc869f8c68568",
+      "httpStatus": 200,
+      "contentType": "application/vnd.oci.image.manifest.v1+json",
+      "dockerContentDigest": "sha256:2de55d24fbc5b690ea02e5e0edd08f94b3a43bc99a0c8eb18ecbc869f8c68568",
+      "responseDate": "Thu, 15 Oct 2026 12:14:42 GMT",
+      "bodyBytes": 4847,
+      "bodySHA256": "sha256:2de55d24fbc5b690ea02e5e0edd08f94b3a43bc99a0c8eb18ecbc869f8c68568",
+      "expectedDescriptorDigest": "sha256:2de55d24fbc5b690ea02e5e0edd08f94b3a43bc99a0c8eb18ecbc869f8c68568"
+    },
+    "linuxAmd64Config": {
+      "requestedUrl": "https://registry-1.docker.io/v2/bkimminich/juice-shop/blobs/sha256:0cec496d878c6855a1c81694c9f91564082f418b84aece87538adb8850d2437e",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "dockerContentDigest": null,
+      "responseDate": "Thu, 15 Oct 2026 12:12:45 GMT",
+      "bodyBytes": 6891,
+      "bodySHA256": "sha256:0cec496d878c6855a1c81694c9f91564082f418b84aece87538adb8850d2437e",
+      "expectedDescriptorDigest": "sha256:0cec496d878c6855a1c81694c9f91564082f418b84aece87538adb8850d2437e"
+    },
+    "comparisonTagIndex": {
+      "requestedUrl": "https://registry-1.docker.io/v2/bkimminich/juice-shop/manifests/v20.2.0",
+      "httpStatus": 200,
+      "contentType": "application/vnd.oci.image.index.v1+json",
+      "dockerContentDigest": "sha256:8739101ade29358abb5469ee66ae78e582c97ed0a5543a4ad102e5fa5193526b",
+      "responseDate": "Thu, 15 Oct 2026 12:14:43 GMT",
+      "bodyBytes": 1609,
+      "bodySHA256": "sha256:8739101ade29358abb5469ee66ae78e582c97ed0a5543a4ad102e5fa5193526b",
+      "expectedDescriptorDigest": null
+    }
+  }
+}

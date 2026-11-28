@@ -1,0 +1,4 @@
+Start: 2026-10-14T14:46:44.8477440+02:00
+Command: docker buildx imagetools inspect bkimminich/juice-shop:20.2.0
+Exit code: 1
+End: 2026-10-14T14:46:46.8766879+02:00

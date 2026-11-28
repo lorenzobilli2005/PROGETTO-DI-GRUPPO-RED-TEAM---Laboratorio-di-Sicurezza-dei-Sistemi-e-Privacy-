@@ -1,0 +1,67 @@
+{
+  "test_id": "MAN-002",
+  "source": "CUA browser CDP; selected non-sensitive events",
+  "browser_url": "http://127.0.0.1:3000/#/search?q=%3Ciframe%20src%3D%22javascript%3Aalert('xss')%22%3E",
+  "payload": "<iframe src=\"javascript:alert('xss')\">",
+  "events": [
+    {
+      "method": "Network.requestWillBeSent",
+      "sequence": 37,
+      "requestId": "5EB6754CE54C95D36FA96AC12C679397",
+      "url": "http://127.0.0.1:3000/",
+      "status": null,
+      "type": "Document",
+      "message": null,
+      "wallTime": 1792071188.287683
+    },
+    {
+      "method": "Network.responseReceived",
+      "sequence": 42,
+      "requestId": "5EB6754CE54C95D36FA96AC12C679397",
+      "url": "http://127.0.0.1:3000/",
+      "status": 200,
+      "type": "Document",
+      "message": null,
+      "wallTime": null
+    },
+    {
+      "method": "Network.requestWillBeSent",
+      "sequence": 143,
+      "requestId": "19496.92",
+      "url": "http://127.0.0.1:3000/rest/products/search?q=",
+      "status": null,
+      "type": "Fetch",
+      "message": null,
+      "wallTime": 1792071188.484893
+    },
+    {
+      "method": "Network.responseReceived",
+      "sequence": 227,
+      "requestId": "19496.92",
+      "url": "http://127.0.0.1:3000/rest/products/search?q=",
+      "status": 200,
+      "type": "Fetch",
+      "message": null,
+      "wallTime": null
+    },
+    {
+      "method": "Page.javascriptDialogOpening",
+      "sequence": 252,
+      "requestId": null,
+      "url": null,
+      "status": null,
+      "type": "alert",
+      "message": "xss",
+      "wallTime": null
+    }
+  ],
+  "response_summary": {
+    "endpoint": "GET /rest/products/search?q=",
+    "status": 200,
+    "body_json_status": "success",
+    "body_data_count": 46,
+    "body_character_count": 16557
+  },
+  "note": "The URL fragment is not sent in the HTTP document request; script execution was observed as Page.javascriptDialogOpening. The browser API cannot screenshot while alert is open.",
+  "saved_local": "2026-10-15T15:35:27.730093+02:00"
+}

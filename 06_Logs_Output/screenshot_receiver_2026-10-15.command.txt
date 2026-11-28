@@ -1,0 +1,3 @@
+Timestamp: 2026-10-15T14:20:29.0030755+02:00
+Command: C:\Users\leona\AppData\Local\Programs\Python\Python313\python.exe C:\Cybersecurity-Project\02_Setup_Ambiente\save_browser_screenshot.py
+PID: 35300

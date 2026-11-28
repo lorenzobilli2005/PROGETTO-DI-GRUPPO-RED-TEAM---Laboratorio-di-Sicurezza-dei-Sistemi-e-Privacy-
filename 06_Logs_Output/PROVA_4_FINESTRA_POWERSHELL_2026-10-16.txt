@@ -1,0 +1,42 @@
+﻿**********************
+Inizio trascrizione Windows PowerShell
+Ora di inizio: 20261016105627
+Nome utente: PC-DESKTOP\leona
+Esegui come utente: PC-DESKTOP\leona
+Nome configurazione: 
+Computer PC-DESKTOP (Microsoft Windows NT 10.0.26300.0)
+Applicazione host: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoLogo -NoProfile -NoExit -ExecutionPolicy Bypass -File C:\Cybersecurity-Project\02_Setup_Ambiente\mostra_prova_4_xss_eventi_2026-10-16.ps1
+ID processo: 25444
+PSVersion: 5.1.26100.9549
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9549
+BuildVersion: 10.0.26100.9549
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+PROVA 4/4 - XSS: EVENTI BROWSER DEL 15/10
+Visualizzazione locale: 2026-10-16 10:56:27 +02:00
+Solo lettura della traccia: nessun nuovo payload eseguito oggi.
+
+> Get-Content MAN-002-browser-cdp.json -Raw | ConvertFrom-Json
+Sorgente: CUA browser CDP; selected non-sensitive events
+Salvata il: 2026-10-15T15:35:27.730093+02:00
+Payload dimostrativo: <iframe src="javascript:alert('xss')">
+URL del browser: http://127.0.0.1:3000/#/search?q=%3Ciframe%20src%3D%22javascript%3Aalert('xss')%22%3E
+
+Eventi HTTP e dialogo registrati dal browser:
+REQUEST  http://127.0.0.1:3000/
+RESPONSE http://127.0.0.1:3000/  HTTP 200
+REQUEST  http://127.0.0.1:3000/rest/products/search?q=
+RESPONSE http://127.0.0.1:3000/rest/products/search?q=  HTTP 200
+DIALOG   Page.javascriptDialogOpening  type=alert  message=xss
+
+Il payload nel fragment #/search non fu inviato nei GET HTTP.
+La prova dell'esecuzione e' l'evento browser DIALOG alert/xss.
+Fine prova 4. Finestra lasciata aperta per lo screenshot.
+**********************
+Fine trascrizione Windows PowerShell
+Ora di fine: 20261016105627
+**********************

@@ -1,0 +1,4 @@
+Timestamp: 2026-10-15T15:24:54.8621745+02:00
+Command: C:\Users\leona\AppData\Local\Programs\Python\Python313\python.exe C:\Cybersecurity-Project\02_Setup_Ambiente\save_browser_evidence.py
+PID: 37232
+Stopped PID 37232 after all browser screenshots: 2026-10-15T15:45:29.9128187+02:00

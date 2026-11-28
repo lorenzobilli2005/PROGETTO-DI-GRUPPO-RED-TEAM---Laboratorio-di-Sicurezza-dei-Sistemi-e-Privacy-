@@ -1,0 +1,8 @@
+Derived display copy for the 16 Oct terminal screenshot; source: MAN-001-ui-login.request.txt (browser capture, 15 Oct). The dummy password input is additionally obscured here. No new HTTP request was sent.
+POST http://127.0.0.1:3000/rest/user/login HTTP/1.1
+Accept: application/json, text/plain, */*
+Content-Type: application/json
+Referer: http://127.0.0.1:3000/
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
+
+{"email": "' OR true--", "password": "[REDACTED_TEST_INPUT]"}

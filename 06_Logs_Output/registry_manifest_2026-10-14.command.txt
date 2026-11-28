@@ -1,0 +1,6 @@
+Start: 2026-10-14T14:46:10.3933128+02:00
+Command: docker manifest inspect bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
+Exit code: 0
+End: 2026-10-14T14:46:20.4228020+02:00
+Stdout: C:\Cybersecurity-Project\06_Logs_Output\registry_manifest_2026-10-14.json
+Stderr: C:\Cybersecurity-Project\06_Logs_Output\registry_manifest_2026-10-14.stderr.txt

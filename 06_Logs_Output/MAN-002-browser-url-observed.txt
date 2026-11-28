@@ -1,0 +1,11 @@
+MAN-002 browser URL observation
+
+The `browser_url` field in MAN-002-browser-cdp.json records the input URL generated
+before navigation, where the colon in `javascript:` was encoded as `%3A`.
+After navigation, the live browser tab reported this normalized URL:
+
+http://127.0.0.1:3000/#/search?q=%3Ciframe%20src%3D%22javascript:alert('xss')%22%3E
+
+The two forms decode to the same route parameter. This note is derived from the
+CUA browser tab URL observation and is kept separately so the earlier CDP
+capture file and its original save hash remain unchanged.

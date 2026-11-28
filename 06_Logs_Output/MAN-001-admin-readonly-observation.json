@@ -1,0 +1,29 @@
+{
+  "test_id": "MAN-001",
+  "source": "Live CUA browser accessibility state and selected CDP Network events; manually transcribed without authentication headers or response bodies",
+  "browser_url": "http://127.0.0.1:3000/#/administration",
+  "ui_observation": {
+    "challenge_toasts": ["Login Admin", "Admin Section"],
+    "heading": "Administration",
+    "visible_sections": ["Registered Users", "Customer Feedback"],
+    "action_limit": "No admin edit, delete, setting change, or content export was performed"
+  },
+  "selected_requests": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/rest/user/authentication-details/",
+      "request_id": "19084.108",
+      "wall_time_unix": 1792070956.61021,
+      "response_status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/Feedbacks/",
+      "request_id": "19084.109",
+      "wall_time_unix": 1792070956.610838,
+      "response_status": 200
+    }
+  ],
+  "screenshot": "05_Screenshots/MAN001_ADMIN_SECTION.jpg",
+  "screenshot_sha256": "52091db86973fa9b868e8f9118cee213453f38b5607bbe285e838a9c78e215c6"
+}

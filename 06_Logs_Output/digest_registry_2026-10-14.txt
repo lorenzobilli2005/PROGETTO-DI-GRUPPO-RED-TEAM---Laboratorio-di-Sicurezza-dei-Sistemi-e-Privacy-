@@ -1,0 +1,26 @@
+Name:      docker.io/bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
+           
+Manifests: 
+  Name:        docker.io/bkimminich/juice-shop@sha256:2de55d24fbc5b690ea02e5e0edd08f94b3a43bc99a0c8eb18ecbc869f8c68568
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/amd64
+               
+  Name:        docker.io/bkimminich/juice-shop@sha256:a43425d3a6cde8dc1f475b776d803fb47c911f7053e9a48c432a9a76b2d9ccc7
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/arm64
+               
+  Name:        docker.io/bkimminich/juice-shop@sha256:eddfe0c36c4d18e5ececf88f51e91fe1daa43f3125b8f3001d5897fd5e4b9ae6
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    vnd.docker.reference.type:   attestation-manifest
+    vnd.docker.reference.digest: sha256:2de55d24fbc5b690ea02e5e0edd08f94b3a43bc99a0c8eb18ecbc869f8c68568
+               
+  Name:        docker.io/bkimminich/juice-shop@sha256:93b7be7fcb375d91d0dfae74ffea00c5a0f30a8baf498e0572c9da7441d4a523
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    vnd.docker.reference.digest: sha256:a43425d3a6cde8dc1f475b776d803fb47c911f7053e9a48c432a9a76b2d9ccc7
+    vnd.docker.reference.type:   attestation-manifest
