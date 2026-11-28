@@ -1,1 +1,0 @@
-ERROR: docker.io/bkimminich/juice-shop:20.2.0: not found

@@ -1,4 +1,0 @@
-Start: 2026-10-15T14:13:59.9274278+02:00
-Command: docker image pull bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
-Exit code: 0
-End: 2026-10-15T14:14:15.7054291+02:00

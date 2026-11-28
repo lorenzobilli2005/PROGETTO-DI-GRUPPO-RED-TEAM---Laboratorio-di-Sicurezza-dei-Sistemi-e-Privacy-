@@ -1,0 +1,7 @@
+Derived excerpt from Docker Desktop host log, not the complete original log.
+Source: C:\Users\leona\AppData\Local\Docker\log\host\docker-desktop.exe.log
+Source SHA256 at capture: 84A001858640927A254A4915AAE1439E7DFA954B814B47D896236CD40393BFE3
+Captured: 2026-10-15T13:10:55.5433392+02:00
+Source line: 122
+
+[2026-10-15T11:05:45.852205300Z][docker-desktop.exe.ipc] (61f2a5fb-0) e2bd1429-docker-desktop-cli C<-S 32d7f692-BackendAPI GET /backend/state (2.1165ms): {"docker":"stopped","dockerAPI":"stopped","hasNoVirtualization":true,"idle":"running","mode":"linux","noVirtualizationReason":"WslVirtualMachinePlatformNotEnabled","sessionID":"...","state":"stopped","stopReason":"engine linux/wsl failed to start: checking preconditions: Virtual Machine Platform not enabled\nNo virtualization available"}

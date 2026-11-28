@@ -1,0 +1,25 @@
+2026-10-15T12:17:34.996384017Z info: Detected Node.js version v24.19.0 (SUCCESS)
+2026-10-15T12:17:34.996770064Z info: Detected OS linux (SUCCESS)
+2026-10-15T12:17:34.996888764Z info: Detected CPU x64 (SUCCESS)
+2026-10-15T12:17:35.016945649Z info: Configuration default validated (SUCCESS)
+2026-10-15T12:17:35.046732433Z info: Entity models 21 of 21 are initialized (SUCCESS)
+2026-10-15T12:17:35.049007685Z info: All dependencies in ./package.json are satisfied (SUCCESS)
+2026-10-15T12:17:35.103667777Z info: Required file server.js is present (SUCCESS)
+2026-10-15T12:17:35.103698945Z info: Required file index.html is present (SUCCESS)
+2026-10-15T12:17:35.103848258Z info: Required file main.js is present (SUCCESS)
+2026-10-15T12:17:35.103968897Z info: Required file styles.css is present (SUCCESS)
+2026-10-15T12:17:35.103980719Z info: Required file polyfills.js is present (SUCCESS)
+2026-10-15T12:17:35.104152646Z info: Required file matching /^hacking-instructor-.+\.js$/ is present (SUCCESS)
+2026-10-15T12:17:35.106596000Z info: Port 3000 is available (SUCCESS)
+2026-10-15T12:17:35.538473266Z info: Domain https://www.alchemy.com/ is reachable (SUCCESS)
+2026-10-15T12:17:35.538493770Z warn: Environment variable ALCHEMY_API_KEY is not present (WARNING)
+2026-10-15T12:17:35.538538061Z warn: "Mint the Honey Pot" challenge will not work as intended without a valid ALCHEMY_API_KEY
+2026-10-15T12:17:35.538539569Z warn: "Wallet Depletion" challenge will not work as intended without a valid ALCHEMY_API_KEY
+2026-10-15T12:17:35.538588348Z info: Check https://howto-web3.owasp-juice.shop for instructions on how to set up and configure the Alchemy API
+2026-10-15T12:17:35.541042489Z warn: Domain http://localhost:11434/v1 is not reachable (WARNING)
+2026-10-15T12:17:35.541054387Z warn: "Chatbot Prompt Injection" challenge will not work as intended without access to http://localhost:11434/v1
+2026-10-15T12:17:35.541055492Z warn: "Greedy Chatbot Manipulation" challenge will not work as intended without access to http://localhost:11434/v1
+2026-10-15T12:17:35.541056138Z warn: "AI Debugging" challenge will not work as intended without access to http://localhost:11434/v1
+2026-10-15T12:17:35.541099043Z warn: "System Prompt Extraction" challenge will not work as intended without access to http://localhost:11434/v1
+2026-10-15T12:17:35.541103490Z info: Check https://howto-llm.owasp-juice.shop for instructions on how to set up and configure the LLM API
+2026-10-15T12:17:39.296936449Z info: Server listening on port 3000

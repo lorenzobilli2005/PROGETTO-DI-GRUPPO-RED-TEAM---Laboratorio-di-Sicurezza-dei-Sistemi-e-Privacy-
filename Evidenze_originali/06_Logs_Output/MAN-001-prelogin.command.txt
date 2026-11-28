@@ -1,0 +1,4 @@
+Start: 2026-10-15T15:25:27.4492642+02:00
+Command: curl.exe --http1.1 --silent --show-error --request GET --dump-header MAN-001-prelogin.headers.txt --output MAN-001-prelogin.body.json --trace-ascii MAN-001-prelogin.trace.txt http://127.0.0.1:3000/rest/user/whoami
+ExitCode: 0
+End: 2026-10-15T15:25:27.5512826+02:00

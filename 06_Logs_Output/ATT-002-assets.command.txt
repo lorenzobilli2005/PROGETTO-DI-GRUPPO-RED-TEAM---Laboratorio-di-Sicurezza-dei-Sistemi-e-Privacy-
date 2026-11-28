@@ -1,1 +1,0 @@
-curl.exe --http1.1 --noproxy "*" --max-time 15 --max-filesize 12000 --verbose --request GET --dump-header "C:\Cybersecurity-Project\06_Logs_Output\ATT-002-assets.headers.txt" --output "C:\Cybersecurity-Project\06_Logs_Output\ATT-002-assets.body.html" "http://127.0.0.1:3000/assets"

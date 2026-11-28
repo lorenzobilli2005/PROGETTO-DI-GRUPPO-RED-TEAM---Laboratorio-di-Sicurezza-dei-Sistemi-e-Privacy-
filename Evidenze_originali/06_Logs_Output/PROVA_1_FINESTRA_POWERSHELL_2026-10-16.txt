@@ -1,0 +1,42 @@
+﻿**********************
+Inizio trascrizione Windows PowerShell
+Ora di inizio: 20261016104906
+Nome utente: PC-DESKTOP\leona
+Esegui come utente: PC-DESKTOP\leona
+Nome configurazione: 
+Computer PC-DESKTOP (Microsoft Windows NT 10.0.26300.0)
+Applicazione host: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoLogo -NoProfile -NoExit -ExecutionPolicy Bypass -File C:\Cybersecurity-Project\02_Setup_Ambiente\mostra_prova_1_digest_2026-10-16.ps1
+ID processo: 14640
+PSVersion: 5.1.26100.9549
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9549
+BuildVersion: 10.0.26100.9549
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+PROVA 1/4 - VERIFICA DOCUMENTALE, SOLA LETTURA
+Data locale: 2026-10-16 10:49:06 +02:00
+Immagine originale di Lorenzo: riferimento immutabile per digest.
+
+> docker version --format {{.Client.Version}} / {{.Server.Version}}
+29.8.2 / 29.8.2
+
+> docker image inspect bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
+
+
+Id          : sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
+RepoDigests : bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
+Created     : 2026-08-11T05:23:51.224699303Z
+Platform    : linux/amd64
+Version     : 20.2.0
+
+
+
+Fine prova 1. Finestra lasciata aperta per lo screenshot.
+Il pull originale e il docker run del 15/10 non sono stati ripetuti.
+**********************
+Fine trascrizione Windows PowerShell
+Ora di fine: 20261016104906
+**********************

@@ -1,4 +1,0 @@
-Timestamp: 2026-10-15T14:17:33.5519709+02:00
-Command: docker run --detach --name juice-shop-vapt --publish 127.0.0.1:3000:3000 bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
-ExitCode: 0
-Finished: 2026-10-15T14:17:34.1822321+02:00

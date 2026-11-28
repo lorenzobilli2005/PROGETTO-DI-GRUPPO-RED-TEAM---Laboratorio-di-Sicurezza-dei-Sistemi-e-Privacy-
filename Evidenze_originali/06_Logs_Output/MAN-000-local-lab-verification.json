@@ -1,0 +1,18 @@
+{
+  "checked_local": "2026-10-15T15:37:27.8490225+02:00",
+  "container_name": "/juice-shop-vapt",
+  "container_state": "running",
+  "container_image_id": "sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e",
+  "image_id": "sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e",
+  "repo_digests": [
+    "bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e"
+  ],
+  "oci_version": "20.2.0",
+  "host_binding": [
+    {
+      "HostIp": "127.0.0.1",
+      "HostPort": "3000"
+    }
+  ],
+  "target": "http://127.0.0.1:3000"
+}

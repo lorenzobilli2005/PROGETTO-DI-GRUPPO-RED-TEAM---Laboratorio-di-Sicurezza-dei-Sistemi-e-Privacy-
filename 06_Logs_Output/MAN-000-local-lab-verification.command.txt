@@ -1,7 +1,0 @@
-Data locale: 2026-10-15 15:37:27 CEST
-Shell: PowerShell
-Comandi di sola lettura:
-docker container inspect juice-shop-vapt
-docker image inspect bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
-Valori selezionati dall output JSON nei campi State.Status, Image, RepoDigests, Config.Labels.org.opencontainers.image.version e HostConfig.PortBindings.
-Exit code: 0

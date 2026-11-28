@@ -1,2 +1,0 @@
-Data locale: 2026-10-14T10:25:39.5123084+02:00 Comando: Docker Desktop Installer 4.95.0.exe install --user SHA256 verificato: 73431DB38491F770543880366228A23C993F84D1E8E045F56D83B8A98940CF76 Firma Authenticode: Valid, Docker Inc
-Exit code: 0

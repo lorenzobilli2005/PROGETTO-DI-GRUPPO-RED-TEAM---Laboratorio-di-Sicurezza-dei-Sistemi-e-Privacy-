@@ -1,3 +1,0 @@
-Timestamp: 2026-10-15T14:18:05.9603362+02:00
-Command: C:\Users\leona\AppData\Local\Programs\Python\Python313\python.exe -m http.server 8000 --bind 127.0.0.1 --directory C:\Cybersecurity-Project\03_Exploitation
-PID: 33544

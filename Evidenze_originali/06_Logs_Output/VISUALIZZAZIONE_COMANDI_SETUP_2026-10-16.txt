@@ -1,0 +1,43 @@
+﻿**********************
+Inizio trascrizione Windows PowerShell
+Ora di inizio: 20261016103336
+Nome utente: PC-DESKTOP\leona
+Esegui come utente: PC-DESKTOP\leona
+Nome configurazione: 
+Computer PC-DESKTOP (Microsoft Windows NT 10.0.26300.0)
+Applicazione host: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoLogo -NoProfile -NoExit
+ID processo: 47916
+PSVersion: 5.1.26100.9549
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9549
+BuildVersion: 10.0.26100.9549
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Trascrizione avviata. File di output: .\06_Logs_Output\VISUALIZZAZIONE_COMANDI_SETUP_2026-10-16.txt
+PS C:\Cybersecurity-Project> Write-Host 'Solo visualizzazione dei log originali del 15/10: nessun nuovo pull o run'
+Solo visualizzazione dei log originali del 15/10: nessun nuovo pull o run
+PS C:\Cybersecurity-Project> Get-Content '.\06_Logs_Output\docker_pull_digest_2026-10-15.command.txt'
+Start: 2026-10-15T14:13:59.9274278+02:00
+Command: docker image pull bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
+Exit code: 0
+End: 2026-10-15T14:14:15.7054291+02:00
+PS C:\Cybersecurity-Project> Get-Content '.\06_Logs_Output\docker_pull_digest_2026-10-15.stdout.txt' | Select-Object -Last 4
+467afe997cab: Pull complete
+Digest: sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
+Status: Downloaded newer image for bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
+docker.io/bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
+PS C:\Cybersecurity-Project> Get-Content '.\06_Logs_Output\docker_run_digest_2026-10-15.command.txt'
+Timestamp: 2026-10-15T14:17:33.5519709+02:00
+Command: docker run --detach --name juice-shop-vapt --publish 127.0.0.1:3000:3000 bkimminich/juice-shop@sha256:73c53fbf442e8337b3ea3d98c7e8550308854701ebdfce4cc39768f36b75430e
+ExitCode: 0
+Finished: 2026-10-15T14:17:34.1822321+02:00
+PS C:\Cybersecurity-Project> Get-Content '.\06_Logs_Output\docker_run_digest_2026-10-15.output.txt'
+b01e98b8cf0d352f3cb9ff7c3eb9f8e7202206eddde66d56a12fafb742902af8
+PS C:\Cybersecurity-Project> Stop-Transcript
+**********************
+Fine trascrizione Windows PowerShell
+Ora di fine: 20261016103418
+**********************

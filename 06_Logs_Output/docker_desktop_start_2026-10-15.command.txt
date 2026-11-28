@@ -1,4 +1,0 @@
-Start: 2026-10-15T13:04:36.0833336+02:00
-Command: docker desktop start --timeout 60
-Exit code: 1
-End: 2026-10-15T13:05:36.4423619+02:00

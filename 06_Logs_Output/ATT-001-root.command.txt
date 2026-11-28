@@ -1,1 +1,0 @@
-curl.exe --http1.1 --noproxy "*" --max-time 15 --max-filesize 12000 --verbose --request GET --header "Origin: http://127.0.0.1:8000" --dump-header "C:\Cybersecurity-Project\06_Logs_Output\ATT-001-root.headers.txt" --output "C:\Cybersecurity-Project\06_Logs_Output\ATT-001-root.body.html" "http://127.0.0.1:3000/"

@@ -1,0 +1,17 @@
+Captured: 2026-10-15T13:11:10.3748584+02:00
+Read-only status after canceled UAC; no repair script transcript was created.
+Command: Get-CimInstance Win32_OptionalFeature for WSL and VMP
+
+Name                              InstallState
+----                              ------------
+VirtualMachinePlatform                       1
+Microsoft-Windows-Subsystem-Linux            2
+
+
+Command: docker desktop status
+Name                Value
+Status              stopped
+SessionID           [redacted in derived status file]
+
+Docker desktop status exit code: 0
+
